@@ -9,8 +9,11 @@
     content="Automation-focused software developer building backend systems, monitoring tools, and workflow automation."
   />
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="experience.css" />
 </head>
 <body>
+  <a class="skip-link" href="#projects">Skip to projects</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
   <div class="bg-blur bg-blur-1"></div>
   <div class="bg-blur bg-blur-2"></div>
 
@@ -18,7 +21,7 @@
     <nav class="navbar">
       <a href="#" class="logo">Julien<span>.</span></a>
 
-      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-controls="nav-links" aria-expanded="false">
         ☰
       </button>
 
@@ -35,11 +38,13 @@
   </header>
 
   <main>
-    <section class="hero section">
+<div class="scroll-story">
+  <div class="story-pin">
+    <section class="hero section story-intro">
       <div class="hero-text reveal">
-        <p class="eyebrow">Automation • Backend • Systems</p>
-        <h1>Hi, I’m Julien</h1>
-        <h2>Automation-Focused Software Developer</h2>
+        <p class="eyebrow">Julien / Software developer</p>
+        <h1>Less manual.<br />More <em>possible.</em></h1>
+        <h2>I build systems that do the heavy lifting.</h2>
         <p class="hero-description">
           I build backend systems, monitoring platforms, workflow automation,
           and practical software that improves reliability and reduces manual work.
@@ -48,7 +53,7 @@
         </p>
 
         <div class="hero-buttons">
-          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#projects" class="btn btn-primary">Explore my work <span aria-hidden="true">+</span></a>
           <a href="https://github.com/JulienSLuk" target="_blank" class="btn btn-secondary">GitHub</a>
           <a href="resume.pdf" target="_blank" class="btn btn-secondary">Resume</a>
         </div>
@@ -77,11 +82,31 @@
         </div>
       </div>
 
-      <div class="hero-image reveal">
+
+    </section>
+    <section class="story-destination" aria-label="Systems in motion">
+      <p class="story-kicker">FROM AN IDEA. TO SOMETHING THAT WORKS.</p>
+      <h2 class="depth-type">SYSTEMS<br /><em>IN MOTION.</em></h2>
+      <p class="story-outro">Good software connects the dots.<br />I build the systems that keep them moving.</p>
+    </section>
+    <div class="carried-device" aria-label="PulseWatch project interface">
+      <div class="device-chrome"><span></span><span></span><span></span><p>pulsewatch / monitoring platform</p></div>
+      <img src="assets/pulsewatch-preview.svg" alt="PulseWatch dashboard moving between the introduction and systems sections" fetchpriority="high" />
+      <div class="device-footer"><span>PYTHON / FASTAPI</span><span>BUILT BY JULIEN</span></div>
+      <div class="device-tag">LESS MANUAL. MORE POSSIBLE.</div>
+    </div>
+    <p class="story-scroll-cue">SCROLL TO PUT THINGS IN MOTION <span aria-hidden="true">↓</span></p>
+  </div>
+</div>
+
+    <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>AUTOMATION <i>✳</i> BACKEND <i>✳</i> SYSTEMS <i>✳</i> BUILT TO SOLVE <i>✳</i> </span><span>AUTOMATION <i>✳</i> BACKEND <i>✳</i> SYSTEMS <i>✳</i> BUILT TO SOLVE <i>✳</i> </span></div></div>
+
+    <section class="intro-strip section reveal">
         <div class="image-frame">
           <img src="assets/profile.jpg" alt="Julien profile photo" />
         </div>
-      </div>
+        <p>Curious by nature.<br /><span>Practical by design.</span></p>
+        <a href="#about">Meet the person behind the code</a>
     </section>
 
     <section id="about" class="section reveal">
@@ -116,23 +141,32 @@
           and reliable software systems.
         </p>
       </div>
+      </div>
     </section>
 
-    <section id="projects" class="section reveal">
+    <section id="projects" class="section projects-section">
       <div class="section-heading">
         <p class="section-label">Projects</p>
-        <h2>Featured work</h2>
+        <h2>Project command center<span class="hud-heading-mark" aria-hidden="true">✳</span></h2><p class="hud-intro">Explore the systems I’ve built. Explore the floating panels, browse the strip, or select a project.</p>
       </div>
+
+      <div class="project-filters" role="group" aria-label="Filter projects">
+        <button class="filter active" data-filter="all" aria-pressed="true">All work <span>6</span></button>
+        <button class="filter" data-filter="backend" aria-pressed="false">Backend</button>
+        <button class="filter" data-filter="automation" aria-pressed="false">Automation</button>
+        <button class="filter" data-filter="ml" aria-pressed="false">Machine learning</button>
+      </div>
+      <p id="filter-status" class="sr-only" role="status"></p>
 
       <div class="project-grid">
         <article class="project-card featured">
-          <img src="assets/pulsewatch.png" alt="PulseWatch dashboard" />
+          <img src="assets/pulsewatch-preview.svg" alt="Redesigned PulseWatch monitoring workspace — interface preview" />
           <div class="project-content">
             <p class="project-type">Backend / Monitoring</p>
             <h3>PulseWatch Monitoring Platform</h3>
             <p>
-              A FastAPI-based service monitoring platform with automated uptime checks,
-              response-time tracking, background jobs, and a live dashboard.
+              A redesigned monitoring workspace with searchable endpoints, manual health checks,
+              status filters, response-time history, and restart-safe background monitoring.
             </p>
 
             <div class="tags">
@@ -144,21 +178,23 @@
             </div>
 
             <div class="project-links">
+              <a class="project-demo-link" href="projects/pulsewatch/?demo=1" target="_blank" rel="noopener noreferrer">Explore demo</a>
               <a href="https://github.com/JulienSLuk/pulsewatch-monitoring-platform" target="_blank">GitHub ↗</a>
             </div>
           </div>
         </article>
 
         <article class="project-card">
-          <img src="assets/food-donation.png" alt="Food donation platform" />
+          <img src="assets/foodshare-preview.svg" alt="FoodShare donation marketplace — interface preview" />
 
           <div class="project-content">
             <p class="project-type">Full Stack / ML</p>
             <h3>Food Donation Platform</h3>
 
             <p>
-              Full-stack platform connecting food donors with individuals and organizations in need.
-              Supports donation posting, request submission, automated matching, machine learning demand prediction, and interactive map visualization.
+              FoodShare connects food donors with nearby communities through a redesigned marketplace.
+              Includes donation and request forms, safe claim transitions, neighbourhood matching,
+              an interactive map, and an illustrative demand model.
             </p>
 
             <div class="tags">
@@ -170,6 +206,7 @@
             </div>
 
             <div class="project-links">
+              <a class="project-demo-link" href="projects/foodshare/?demo=1" target="_blank" rel="noopener noreferrer">Explore demo</a>
               <a href="https://github.com/JulienSLuk/food-donation-platform" target="_blank">
                 GitHub ↗
               </a>
@@ -511,21 +548,21 @@
   </main>
 
   <footer class="footer">
-    <p>© 2026 Julien. Built with HTML, CSS, and JavaScript.</p>
+    <p>© 2026 Julien. Built with curiosity &amp; code.</p>
+    <a href="#">Back to top</a>
   </footer>
 
-  <div id="lightbox" class="lightbox">
-    <button class="lightbox-close" id="lightboxClose">×</button>
-
-    <div class="lightbox-controls">
-      <button id="zoomOut">−</button>
-      <button id="zoomReset">Reset</button>
-      <button id="zoomIn">+</button>
+  <dialog id="lightbox" aria-label="Achievement image viewer">
+    <div class="lightbox-toolbar">
+      <button type="button" id="zoomOut" aria-label="Zoom out">−</button>
+      <button type="button" id="zoomReset">Reset zoom</button>
+      <button type="button" id="zoomIn" aria-label="Zoom in">+</button>
+      <button type="button" id="lightboxClose" aria-label="Close image viewer">Close ×</button>
     </div>
-
-    <img id="lightboxImage" src="" alt="Expanded achievement image" />
-  </div>
+    <div class="lightbox-viewport"><img id="lightboxImage" alt="" /></div>
+  </dialog>
 
   <script src="script.js"></script>
+  <script src="experience.js"></script>
 </body>
 </html>

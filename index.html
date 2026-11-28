@@ -10,6 +10,7 @@
   />
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="experience.css" />
+  <link rel="stylesheet" href="achievements.css" />
 </head>
 <body>
   <a class="skip-link" href="#projects">Skip to projects</a>
@@ -506,26 +507,33 @@
       </div>
     </section>
 
-    <section id="achievements" class="section reveal">
-      <div class="section-heading">
-        <p class="section-label">Achievements</p>
-        <h2>Certificates, awards, and testimonials</h2>
+    <section id="achievements" class="section achievement-section">
+      <div class="section-heading achievement-heading">
+        <div><p class="section-label">Recognition &amp; recommendations</p><h2>A track record,<br />beyond the code.</h2></div>
+        <p>Learning put into practice. Work recognised by the people I’ve worked with.</p>
       </div>
-
-      <div class="achievement-category">
-        <h3>Certificates</h3>
-        <div class="achievement-grid" id="certificatesGrid"></div>
+      <div class="recommendation-highlights" id="recommendation-highlights" aria-label="Featured professional recommendations"></div>
+      <div class="achievement-library">
+        <div class="achievement-tabs" role="tablist" aria-label="Achievement collections">
+          <button type="button" role="tab" id="tab-certificates" aria-controls="achievement-panel" aria-selected="true" tabindex="0" data-collection="certificates">Certificates <span data-count="certificates">—</span></button>
+          <button type="button" role="tab" id="tab-testimonials" aria-controls="achievement-panel" aria-selected="false" tabindex="-1" data-collection="testimonials">Testimonials <span data-count="testimonials">—</span></button>
+          <button type="button" role="tab" id="tab-awards" aria-controls="achievement-panel" aria-selected="false" tabindex="-1" data-collection="awards">Awards &amp; recognition <span data-count="awards">—</span></button>
+          <button type="button" role="tab" id="tab-moments" aria-controls="achievement-panel" aria-selected="false" tabindex="-1" data-collection="moments">Beyond work <span data-count="moments">—</span></button>
+        </div>
+        <div id="achievement-panel" role="tabpanel" aria-labelledby="tab-certificates">
+          <div class="achievement-tools">
+            <label class="achievement-search"><span aria-hidden="true">⌕</span><input type="search" id="achievement-search" placeholder="Search titles, issuers, or topics" aria-label="Search current achievement collection" /></label>
+            <select id="achievement-topic" aria-label="Filter achievement topic"><option value="">All topics</option></select>
+            <select id="achievement-sort" aria-label="Sort achievements"><option value="curated">Curated order</option><option value="newest">Newest first</option><option value="title">Title A–Z</option></select>
+          </div>
+          <div class="achievement-result-line"><p id="achievement-status" role="status">Loading the collection…</p><button type="button" id="achievement-clear" hidden>Clear filters</button></div>
+          <div id="achievement-cards" class="credential-grid" aria-busy="true"></div>
+          <div class="achievement-empty" id="achievement-empty" hidden><h3>No results in this collection.</h3><p>Try a different search or topic, or choose another collection.</p></div>
+          <div class="achievement-load"><button type="button" id="achievement-more" hidden>Show more</button><button type="button" id="achievement-retry" hidden>Retry loading</button></div>
+          <p class="achievement-note">Open any entry to read the original. Related pages are grouped together.</p>
+        </div>
       </div>
-
-      <div class="achievement-category">
-        <h3>Awards</h3>
-        <div class="achievement-grid" id="awardsGrid"></div>
-      </div>
-
-      <div class="achievement-category">
-        <h3>Testimonials</h3>
-        <div class="achievement-grid" id="testimonialsGrid"></div>
-      </div>
+      <noscript><p class="achievement-note">Enable JavaScript to browse the gallery, or open the <a href="assets/achievements/manifest.json">document index</a>.</p></noscript>
     </section>
 
     <section id="contact" class="section reveal">
@@ -552,17 +560,19 @@
     <a href="#">Back to top</a>
   </footer>
 
-  <dialog id="lightbox" aria-label="Achievement image viewer">
-    <div class="lightbox-toolbar">
-      <button type="button" id="zoomOut" aria-label="Zoom out">−</button>
-      <button type="button" id="zoomReset">Reset zoom</button>
-      <button type="button" id="zoomIn" aria-label="Zoom in">+</button>
-      <button type="button" id="lightboxClose" aria-label="Close image viewer">Close ×</button>
+  <dialog id="lightbox" class="achievement-viewer" aria-labelledby="viewer-title">
+    <header class="viewer-header"><div><p id="viewer-category"></p><h2 id="viewer-title">Achievement</h2><p id="viewer-issuer"></p></div><button type="button" id="lightboxClose" aria-label="Close achievement viewer">Close ×</button></header>
+    <div class="viewer-toolbar" role="group" aria-label="Document controls">
+      <button type="button" id="viewer-prev" aria-label="Previous document">Previous</button><span id="viewer-counter" role="status"></span><button type="button" id="viewer-next" aria-label="Next document">Next</button>
+      <div class="viewer-zoom"><button type="button" id="zoomOut" aria-label="Zoom out">−</button><button type="button" id="zoomReset" aria-label="Fit document to view">Fit</button><button type="button" id="zoomIn" aria-label="Zoom in">+</button><button type="button" id="viewer-rotate" aria-label="Rotate document clockwise">Rotate</button></div>
+      <a id="viewer-original" target="_blank" rel="noopener noreferrer">Open original</a>
     </div>
-    <div class="lightbox-viewport"><img id="lightboxImage" alt="" /></div>
+    <div class="lightbox-viewport" id="viewer-viewport"><div id="viewer-canvas"><img id="lightboxImage" alt="" /></div><p id="viewer-image-error" role="alert" hidden>Image could not load. Try opening the original.</p></div>
+    <footer class="viewer-footer"><p id="viewer-description"></p><span>Left / right to browse · + / − to zoom · Esc to close</span></footer>
   </dialog>
 
   <script src="script.js"></script>
   <script src="experience.js"></script>
+  <script src="achievements.js"></script>
 </body>
 </html>

@@ -1,0 +1,458 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "scrum",
+      "category": "certificates",
+      "title": "Professional Scrum Master I",
+      "issuer": "Scrum.org",
+      "topic": "Agile",
+      "documents": [
+        {
+          "folder": "certificates",
+          "file": "scrum.png"
+        }
+      ],
+      "date": "2022-12-08",
+      "description": "Professional certification in Scrum principles and the Scrum Master role.",
+      "featured": true
+    },
+    {
+      "id": "uipath",
+      "category": "certificates",
+      "title": "RPA Developer Foundation",
+      "issuer": "UiPath",
+      "topic": "Automation",
+      "documents": [
+        {
+          "folder": "certificates",
+          "file": "uipath.png"
+        }
+      ],
+      "date": "2022-07-26",
+      "description": "Completion of the RPA Developer Foundation learning plan, version 2020.10.",
+      "featured": true
+    },
+    {
+      "id": "workato",
+      "category": "certificates",
+      "title": "Automation Pro I",
+      "issuer": "Workato Automation Institute",
+      "topic": "Automation",
+      "documents": [
+        {
+          "folder": "certificates",
+          "file": "workato.png"
+        }
+      ],
+      "date": "2022-05-18",
+      "description": "Automation training covering recipes, triggers, conditions, data mapping, formulas, and jobs.",
+      "featured": true
+    },
+    {
+      "id": "ibm",
+      "category": "certificates",
+      "title": "Enterprise Design Thinking Practitioner",
+      "issuer": "IBM",
+      "topic": "Design",
+      "documents": [
+        {
+          "folder": "certificates",
+          "file": "ibm.png"
+        }
+      ],
+      "date": "2022-12-29",
+      "description": "Practitioner credential in enterprise design thinking."
+    },
+    {
+      "id": "mllil",
+      "category": "certificates",
+      "title": "Machine Learning with Python: Foundations",
+      "issuer": "LinkedIn Learning",
+      "topic": "AI & data",
+      "documents": [
+        {
+          "folder": "certificates",
+          "file": "mlLIL.png"
+        }
+      ],
+      "date": "2022-11-19",
+      "description": "Course completion in the foundations of machine learning with Python."
+    },
+    {
+      "id": "ailil",
+      "category": "certificates",
+      "title": "Artificial Intelligence Foundations: Neural Networks",
+      "issuer": "LinkedIn Learning",
+      "topic": "AI & data",
+      "documents": [
+        {
+          "folder": "certificates",
+          "file": "aiLIL.png"
+        }
+      ],
+      "date": "2023-01-03",
+      "description": "Course completion covering neural network foundations."
+    },
+    {
+      "id": "nlplil",
+      "category": "certificates",
+      "title": "NLP with Python for Machine Learning Essential Training",
+      "issuer": "LinkedIn Learning",
+      "topic": "AI & data",
+      "documents": [
+        {
+          "folder": "certificates",
+          "file": "nlpLIL.png"
+        },
+        {
+          "folder": "certificates",
+          "file": "nlpLILexam.png"
+        }
+      ],
+      "date": "2022-07-03",
+      "description": "Course completion and the accompanying continuing professional education record.",
+      "documentLabels": [
+        "Course certificate",
+        "CPE record"
+      ]
+    },
+    {
+      "id": "datalil",
+      "category": "certificates",
+      "title": "Data Fluency: Exploring and Describing Data",
+      "issuer": "LinkedIn Learning",
+      "topic": "AI & data",
+      "documents": [
+        {
+          "folder": "certificates",
+          "file": "dataLIL.png"
+        }
+      ],
+      "date": "2022-10-25",
+      "description": "Course completion in exploring, describing, and understanding data."
+    },
+    {
+      "id": "predlil",
+      "category": "certificates",
+      "title": "Predictive Customer Analytics (2017)",
+      "issuer": "LinkedIn Learning",
+      "topic": "AI & data",
+      "documents": [
+        {
+          "folder": "certificates",
+          "file": "predLIL.png"
+        }
+      ],
+      "date": "2022-05-21",
+      "description": "Course completion in predictive customer analytics. The course title includes its 2017 edition."
+    },
+    {
+      "id": "sgx",
+      "category": "certificates",
+      "title": "SIP Online Education Module",
+      "issuer": "SGX Group",
+      "topic": "Finance",
+      "documents": [
+        {
+          "folder": "certificates",
+          "file": "sgx.png"
+        }
+      ],
+      "date": "2023-12-27",
+      "description": "Successful completion of the SGX SIP online education module with a score of 95%."
+    },
+    {
+      "id": "bsmcoin",
+      "category": "awards",
+      "title": "Sergeant Major’s Coin",
+      "issuer": "1st Army Maintenance Base",
+      "topic": "National service",
+      "documents": [
+        {
+          "folder": "awards",
+          "file": "bsmCoin.png"
+        }
+      ],
+      "description": "Recognition for dedication, professionalism, and service to the unit."
+    },
+    {
+      "id": "polyaward2023",
+      "category": "awards",
+      "title": "Edusave Good Progress Award",
+      "issuer": "Ministry of Education · People’s Association",
+      "topic": "Academic",
+      "documents": [
+        {
+          "folder": "awards",
+          "file": "polyAward2023.png"
+        }
+      ],
+      "year": 2023,
+      "description": "Recognition for improvement in academic performance and good conduct during the Diploma in Information Technology."
+    },
+    {
+      "id": "nyaa-silver",
+      "category": "awards",
+      "title": "National Youth Achievement Award — Silver",
+      "issuer": "National Youth Achievement Award",
+      "topic": "Leadership",
+      "documents": [
+        {
+          "folder": "awards",
+          "file": "NYAA_silver.png"
+        }
+      ],
+      "date": "2019-11-05",
+      "description": "Attainment of the Silver level."
+    },
+    {
+      "id": "nyaa-bronze",
+      "category": "awards",
+      "title": "National Youth Achievement Award — Bronze",
+      "issuer": "National Youth Achievement Award",
+      "topic": "Leadership",
+      "documents": [
+        {
+          "folder": "awards",
+          "file": "NYAA_bronze.png"
+        }
+      ],
+      "date": "2019-03-01",
+      "description": "Attainment of the Bronze level."
+    },
+    {
+      "id": "unsw-sci-merit",
+      "category": "awards",
+      "title": "ICAS Science — Merit",
+      "issuer": "UNSW Global",
+      "topic": "STEM",
+      "documents": [
+        {
+          "folder": "awards",
+          "file": "UNSW_sci_merit.png"
+        }
+      ],
+      "year": 2018,
+      "description": "Merit recognition in ICAS Science, Secondary 2."
+    },
+    {
+      "id": "cca-cert-pg1",
+      "category": "awards",
+      "title": "Co-curricular Attainment — Excellent",
+      "issuer": "Hua Yi Secondary School",
+      "topic": "Leadership",
+      "documents": [
+        {
+          "folder": "awards",
+          "file": "CCA_cert_pg1.png"
+        },
+        {
+          "folder": "awards",
+          "file": "CCA_cert_pg2.png"
+        }
+      ],
+      "year": 2020,
+      "description": "A two-page record of leadership, achievement, participation, and service.",
+      "documentLabels": [
+        "Leadership and achievement",
+        "Participation and service"
+      ]
+    },
+    {
+      "id": "student-leader",
+      "category": "awards",
+      "title": "Class Vice-chairperson Appointment",
+      "issuer": "Hua Yi Secondary School",
+      "topic": "Leadership",
+      "documents": [
+        {
+          "folder": "awards",
+          "file": "student_leader.png"
+        }
+      ],
+      "date": "2018-05-18",
+      "description": "Appointment as Class Vice-chairperson of Class 2E3.",
+      "rotation": 90
+    },
+    {
+      "id": "math-olympiad",
+      "category": "awards",
+      "title": "Singapore Mathematical Olympiad — Participation",
+      "issuer": "Singapore Mathematical Society",
+      "topic": "STEM",
+      "documents": [
+        {
+          "folder": "awards",
+          "file": "math_olympiad.png"
+        }
+      ],
+      "year": 2018,
+      "description": "Participation in the Junior Section of the Singapore Mathematical Olympiad."
+    },
+    {
+      "id": "violin-grade3",
+      "category": "awards",
+      "title": "Grade 3 Violin — Pass",
+      "issuer": "ABRSM",
+      "topic": "Music",
+      "documents": [
+        {
+          "folder": "awards",
+          "file": "violin_grade3.png"
+        }
+      ],
+      "year": 2019,
+      "description": "Award in graded examination in music performance, Grade 3 Violin."
+    },
+    {
+      "id": "ocbc-director-referral",
+      "category": "testimonials",
+      "title": "OCBC Managing Director Recommendation",
+      "issuer": "Mayda Lim · Managing Director, Group Engineering",
+      "topic": "Professional references",
+      "documents": [
+        {
+          "folder": "testimonials",
+          "file": "OCBC Director Referral.png"
+        }
+      ],
+      "featured": true,
+      "description": "A recommendation discussing automation delivery, technical understanding, and collaboration.",
+      "quote": "He played a pivotal role in the development and implementation of several automation projects."
+    },
+    {
+      "id": "ocbc-supervisor-referral",
+      "category": "testimonials",
+      "title": "OCBC Supervisor Recommendation",
+      "issuer": "Ajeet Mohan Bhatt · AVP, Group Engineering, OCBC",
+      "topic": "Professional references",
+      "documents": [
+        {
+          "folder": "testimonials",
+          "file": "OCBC Supervisor Referral.png"
+        }
+      ],
+      "featured": true,
+      "description": "A recommendation describing reusable automation, problem solving, and documentation improvements.",
+      "quote": "His work has significantly improved our team's productivity and documentation consistency."
+    },
+    {
+      "id": "nstesti",
+      "category": "testimonials",
+      "title": "National Service Testimonial",
+      "issuer": "National service · Battalion HQ",
+      "topic": "National service",
+      "documents": [
+        {
+          "folder": "testimonials",
+          "file": "nsTesti.png"
+        }
+      ],
+      "description": "A service testimonial covering automation, collaboration, and contributions to unit operations."
+    },
+    {
+      "id": "nsbsomnominee",
+      "category": "testimonials",
+      "title": "Best Soldier of the Month Nomination",
+      "issuer": "National service · Recommending officer",
+      "topic": "National service",
+      "documents": [
+        {
+          "folder": "testimonials",
+          "file": "nsBSOMnominee.png"
+        }
+      ],
+      "date": "2025-05-02",
+      "description": "A nomination recognising macro automation and support across multiple branches. This is a nomination, not a claim of winning the award."
+    },
+    {
+      "id": "ecla6",
+      "category": "testimonials",
+      "title": "Excel Automation — Client Review",
+      "issuer": "Client review · sunnysideup000",
+      "topic": "Client work",
+      "documents": [
+        {
+          "folder": "testimonials",
+          "file": "ecla6.png"
+        }
+      ],
+      "description": "Feedback on a time-saving macro, iterative revisions, and support on a work laptop."
+    },
+    {
+      "id": "ecla8",
+      "category": "testimonials",
+      "title": "Problem Solving — Client Review",
+      "issuer": "Client review · reudom",
+      "topic": "Client work",
+      "documents": [
+        {
+          "folder": "testimonials",
+          "file": "ecla8.jpg"
+        }
+      ],
+      "description": "Feedback on problem solving and meeting the client’s requirements."
+    },
+    {
+      "id": "imdafeedback",
+      "category": "testimonials",
+      "title": "Technology Lesson Observation",
+      "issuer": "Trainer feedback record",
+      "topic": "Teaching",
+      "documents": [
+        {
+          "folder": "testimonials",
+          "file": "imdaFeedback.jpg"
+        }
+      ],
+      "description": "An observation record covering classroom management, instruction, engagement, and lesson delivery."
+    },
+    {
+      "id": "teachersday",
+      "category": "moments",
+      "title": "Teachers’ Day Appreciation",
+      "issuer": "A note from learners",
+      "topic": "Teaching",
+      "documents": [
+        {
+          "folder": "testimonials",
+          "file": "teachersDay.jpg"
+        }
+      ],
+      "description": "A handwritten message of thanks for teaching and supporting learners.",
+      "imageFit": "cover"
+    },
+    {
+      "id": "uog",
+      "category": "moments",
+      "title": "University Community",
+      "issuer": "University group photograph",
+      "topic": "Community",
+      "documents": [
+        {
+          "folder": "testimonials",
+          "file": "UoG.jpg"
+        }
+      ],
+      "description": "A group photograph from university life.",
+      "imageFit": "cover"
+    },
+    {
+      "id": "sparring",
+      "category": "moments",
+      "title": "Sparring Practice",
+      "issuer": "Sport and personal interests",
+      "topic": "Sport",
+      "documents": [
+        {
+          "folder": "testimonials",
+          "file": "sparring.jpg"
+        }
+      ],
+      "description": "A moment from martial arts practice.",
+      "imageFit": "cover",
+      "imagePosition": "center 55%"
+    }
+  ]
+}

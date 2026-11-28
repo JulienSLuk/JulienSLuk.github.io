@@ -78,7 +78,7 @@
   focus.id = 'project-focus-panel';
   const footnote = document.createElement('p');
   footnote.className = 'hud-footnote';
-  footnote.textContent = 'Drag or swipe to explore. Select any floating panel, or browse the strip below. The idle showcase resumes after 1 second without input.';
+  footnote.textContent = 'Drag or swipe to explore. Select any floating panel, or browse the strip below. The idle showcase resumes after 0.5 seconds without input.';
   consolePanel.after(footnote);
   const names = projectCards.map(card => card.querySelector('h3').textContent);
   let available = projectCards.map((_, i) => i);
@@ -176,7 +176,7 @@
     // A resting pointer or a focused navigation button is not ongoing interaction.
     return visible && !autoplayPaused && motionEnabled() && !document.hidden && !dragging && available.length > 1 && !focus.contains(document.activeElement);
   }
-  function scheduleIdle(delay = 1000) {
+  function scheduleIdle(delay = 500) {
     clearTimeout(idleTimer);
     consolePanel.classList.remove('idle-countdown');
     if (!canAutoplay()) return;
@@ -327,7 +327,7 @@
       consolePanel.classList.remove('idle-countdown');
       angle = -available.indexOf(active) * 360 / available.length;
       layoutOrbit();
-    } else scheduleIdle(1000);
+    } else scheduleIdle(500);
   }, { threshold: .08 });
   visibility.observe(consolePanel);
   document.addEventListener('visibilitychange', () => {

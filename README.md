@@ -31,4 +31,4 @@ The sync script copies frontend HTML/CSS/JS and preview artwork only. It forces 
 
 ## Interaction
 
-The project showcase starts after 1 second on entry and resumes after 1 second without input. Dragging, typing, and clicking interrupt it. The footer motion control and system reduced-motion settings disable automatic animation.
+The project showcase starts after 0.5 seconds on entry and resumes after 0.5 seconds without input. Dragging, typing, and clicking interrupt it. The footer motion control and system reduced-motion settings disable automatic animation.

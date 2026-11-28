@@ -237,7 +237,7 @@ body.motion-off .hud-ring { transition: none; }
 .hud-orbit-caption { bottom: 26px; }
 .hud-idle-meter { position: absolute; bottom: 0; left: 0; right: 0; height: 2px; background: #8fd8ff0b; }
 .hud-idle-meter span { display: block; height: 100%; width: 100%; background: #8fd8ff90; transform: scaleX(0); transform-origin: left; }
-.idle-countdown .hud-idle-meter span { animation: idle-fill var(--idle-duration, 1000ms) linear forwards; }
+.idle-countdown .hud-idle-meter span { animation: idle-fill var(--idle-duration, 500ms) linear forwards; }
 .scanning .hud-reticle { box-shadow: 0 0 120px #8fd8ff35, inset 0 0 70px #8fd8ff15; }
 .scanning .orbit-project { border-color: #c4eaff; }
 .hud-focus .project-content p { font-size: 16px; }
